@@ -18,7 +18,7 @@ final readonly class SiteStructureAdminPresenter
         return Smart::render('sf-button', [
             'text' => $this->text($key),
             'scheme' => $scheme,
-            'type' => $scheme === 'danger' ? 'tonal' : 'default',
+            'appearance' => $scheme === 'danger' ? 'tonal' : 'default',
             'native-type' => $nativeType,
         ])->html;
     }
@@ -28,7 +28,7 @@ final readonly class SiteStructureAdminPresenter
         return Smart::render('sf-badge', [
             'text' => $text,
             'scheme' => $scheme,
-            'type' => 'tonal',
+            'appearance' => 'tonal',
             'size' => '1/2',
         ])->html;
     }
@@ -36,7 +36,7 @@ final readonly class SiteStructureAdminPresenter
     public function alert(string $text, string $type = 'info'): string
     {
         return Smart::render('sf-alert', [
-            'type' => $type,
+            'status' => $type === 'danger' ? 'error' : $type,
             'supporting-text' => $text,
         ])->html;
     }

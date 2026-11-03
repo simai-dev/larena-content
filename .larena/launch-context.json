@@ -64,7 +64,9 @@
     "NOTICE",
     "AUTHORS",
     "CITATION.cff",
-    "REUSE.toml"
+    "REUSE.toml",
+    "src/Admin/ContentAdminPresenter.php",
+    "src/Admin/SiteStructureAdminPresenter.php"
   ],
   "forbidden_files": [
     "../link/*",

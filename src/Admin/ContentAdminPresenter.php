@@ -19,7 +19,7 @@ final readonly class ContentAdminPresenter
         return Smart::render('sf-button', [
             'text' => $this->text($key),
             'scheme' => $scheme,
-            'type' => $scheme === 'danger' ? 'tonal' : 'default',
+            'appearance' => $scheme === 'danger' ? 'tonal' : 'default',
             'native-type' => 'submit',
         ])->html;
     }
@@ -29,7 +29,7 @@ final readonly class ContentAdminPresenter
         return Smart::render('sf-badge', [
             'text' => $text,
             'scheme' => $scheme,
-            'type' => 'tonal',
+            'appearance' => 'tonal',
             'size' => '1/2',
         ])->html;
     }
@@ -37,7 +37,7 @@ final readonly class ContentAdminPresenter
     public function alert(string $text, string $type = 'info'): string
     {
         return Smart::render('sf-alert', [
-            'type' => $type,
+            'status' => $type === 'danger' ? 'error' : $type,
             'supporting-text' => $text,
         ])->html;
     }
