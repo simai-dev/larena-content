@@ -34,3 +34,26 @@ nonclaims:
   frontend_complete: false
   all_packages_ready: false
   all_42_packages_ready: false
+delivery:
+  publisher: simai
+  distribution: open
+  license: Apache-2.0
+  requires:
+    larena: dev-main
+    packages:
+      larena/access: dev-main
+      larena/admin: dev-main
+      larena/audit: dev-main
+      larena/auth: dev-main
+      larena/dataview: dev-main
+      larena/filesystem: dev-main
+      larena/property: dev-main
+      larena/rest: dev-main
+      larena/search: dev-main
+      larena/storage: dev-main
+      larena/ui: dev-main
+  capabilities:
+    - larena.capability.content.base
+  requires_capabilities: []
+  data_on_removal: kept_read_only
+  migrations_reversible: true

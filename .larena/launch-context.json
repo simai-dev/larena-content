@@ -66,7 +66,8 @@
     "CITATION.cff",
     "REUSE.toml",
     "src/Admin/ContentAdminPresenter.php",
-    "src/Admin/SiteStructureAdminPresenter.php"
+    "src/Admin/SiteStructureAdminPresenter.php",
+    "scripts/check-delivery-manifest.php"
   ],
   "forbidden_files": [
     "../link/*",
