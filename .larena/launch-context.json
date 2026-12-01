@@ -67,7 +67,8 @@
     "REUSE.toml",
     "src/Admin/ContentAdminPresenter.php",
     "src/Admin/SiteStructureAdminPresenter.php",
-    "scripts/check-delivery-manifest.php"
+    "scripts/check-delivery-manifest.php",
+    ".github/workflows/larena-package-ci.yml"
   ],
   "forbidden_files": [
     "../link/*",
