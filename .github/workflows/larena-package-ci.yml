@@ -19,9 +19,8 @@ jobs:
         run: composer validate --strict
       - name: Run portable package gates
         run: |
-          php scripts/validate-larena-package.php
           find config scripts src tests tools -type f -name '*.php' -print0 | xargs -0 -n1 php -l
           php scripts/check-evidence.php
           php tools/larena-scope-check.php
       - name: Record trusted-workspace boundary
-        run: echo 'The dependency-complete quality gate runs in Larena Root because private path dependencies are intentionally unavailable to this repository token.'
+        run: echo 'scripts/validate-larena-package.php loads larena/property and larena/rest classes, so it runs with the dependency-complete quality gate. The dependency-complete quality gate runs in Larena Root because private path dependencies are intentionally unavailable to this repository token.'
